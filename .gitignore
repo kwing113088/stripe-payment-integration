@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# Docker
+.dockerignore
+Dockerfile.prod
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Database
+*.sqlite
+*.db
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# Production
+.next/
+out/
+.cache/
+.parcel-cache/
+.vercel/
+.output
+.nuxt
+dist/
+
+# IDE specific
+.vscode-test
+.history/
+.ionide/
